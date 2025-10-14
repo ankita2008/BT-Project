@@ -1,10 +1,12 @@
 #include<stdio.h>
 int main(){
-    int n;
+    int option;
+    do{
+        int n;
     printf("Enter Percentage : ");
     scanf("%d",&n);
 
-    if(n>=90){
+ if(n>=90){
         printf("A grade, Excellent Work !!");
     }
     else if(n>=80){
@@ -22,4 +24,10 @@ int main(){
     else{
         printf("F grade, Sorry! You Failed !!");
     }
+
+    printf("are you want to test not number? If yes than enter 1 oterwise you enter 0 for exist...");
+    scanf("%d",&option);
+
+    }
+    while(option!=0);
 }
